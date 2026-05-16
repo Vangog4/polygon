@@ -1,0 +1,65 @@
+name: polygon_odoo
+
+services:
+  db_polygon:
+    image: docker.io/library/postgres:17
+    container_name: odoo_polygon_db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: postgres
+      POSTGRES_USER: odoo_polygon
+      POSTGRES_PASSWORD: Poly_Pass_123
+    volumes:
+      - odoo_polygon_db_data:/var/lib/postgresql/data
+    networks:
+      polygon_net:
+        ipv4_address: 172.30.0.200
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U odoo_polygon"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  web_polygon:
+    image: docker.io/library/odoo:19
+    container_name: odoo_polygon_app
+    restart: unless-stopped
+    depends_on:
+      db_polygon:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:8075:8069"
+      - "127.0.0.1:8077:8073"
+    volumes:
+      - odoo_polygon_web_data:/var/lib/odoo
+      - ./config:/etc/odoo:ro
+      - ./addons:/mnt/extra-addons
+    command: odoo --config /etc/odoo/odoo.conf
+    environment:
+      HOST: 172.30.0.200
+      PORT: "5432"
+      USER: odoo_polygon
+      PASSWORD: Poly_Pass_123
+    networks:
+      polygon_net:
+        ipv4_address: 172.30.0.100
+    healthcheck:
+      test: ["CMD-SHELL", "curl -sf http://localhost:8069/web/health || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 90s
+
+volumes:
+  odoo_polygon_web_data:
+    driver: local
+  odoo_polygon_db_data:
+    driver: local
+
+networks:
+  polygon_net:
+    driver: bridge
+    internal: true
+    ipam:
+      config:
+        - subnet: 172.30.0.0/24

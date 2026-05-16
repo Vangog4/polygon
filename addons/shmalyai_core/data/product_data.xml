@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <!-- Categories -->
+        <record id="shmalyai_cat_targets" model="product.category">
+            <field name="name">Shmalyai Targets</field>
+        </record>
+
+        <record id="shmalyai_cat_hubs" model="product.category">
+            <field name="name">Shmalyai Hubs</field>
+        </record>
+
+        <!-- Base Products -->
+        <record id="product_shmalyai_svetlyak" model="product.template">
+            <field name="name">Шмаляй-Светляк</field>
+            <field name="categ_id" ref="shmalyai_cat_targets"/>
+            <field name="type">consu</field>
+            <field name="is_storable" eval="True"/>
+            <field name="tracking">serial</field>
+            <field name="shmalyai_device_type">edge_node</field>
+            <field name="shmalyai_sensor_type">optical</field>
+            <field name="list_price">4500.0</field>
+            <field name="description_sale">Светодиодный модуль реакции с Mesh-связью. 16 млн цветов, задержка &lt;10мс.</field>
+            <field name="website_description" type="html">
+                <section class="bg-black text-white p-4 border border-danger border-opacity-20">
+                    <h3 class="tactical-header text-danger mb-4">ТЕХНИЧЕСКИЕ ХАРАКТЕРИСТИКИ</h3>
+                    <table class="table table-dark table-borderless small">
+                        <tbody>
+                            <tr><td class="text-white-50">Тип сенсора</td><td>Оптический (высокоскоростной)</td></tr>
+                            <tr><td class="text-white-50">Время реакции</td><td>&lt; 10 мс</td></tr>
+                            <tr><td class="text-white-50">Индикация</td><td>RGB LED (16.7M цветов)</td></tr>
+                            <tr><td class="text-white-50">Дальность связи</td><td>До 500м (Mesh-сеть)</td></tr>
+                            <tr><td class="text-white-50">Автономность</td><td>12 часов активной работы</td></tr>
+                        </tbody>
+                    </table>
+                    <p class="mt-4 text-white-50 italic border-start border-danger ps-3">Предназначен для отработки скоростной стрельбы и переноса огня. Полная интеграция с ИИ "Михалыч".</p>
+                </section>
+            </field>
+        </record>
+
+        <record id="product_shmalyai_vstanka" model="product.template">
+            <field name="name">Шмаляй-Встанька</field>
+            <field name="categ_id" ref="shmalyai_cat_targets"/>
+            <field name="type">consu</field>
+            <field name="is_storable" eval="True"/>
+            <field name="tracking" eval="False"/>
+            <field name="shmalyai_device_type">edge_node</field>
+            <field name="shmalyai_sensor_type">vibration</field>
+            <field name="list_price">8500.0</field>
+            <field name="description_sale">Автоматический поппер из стали Hardox 500. Время подъема: 1.5 сек.</field>
+            <field name="website_description" type="html">
+                <section class="bg-black text-white p-4 border border-danger border-opacity-20">
+                    <h3 class="tactical-header text-danger mb-4">ТАКТИКО-ТЕХНИЧЕСКИЕ ДАННЫЕ</h3>
+                    <table class="table table-dark table-borderless small">
+                        <tbody>
+                            <tr><td class="text-white-50">Материал мишени</td><td>Бронесталь Hardox 500 (6мм)</td></tr>
+                            <tr><td class="text-white-50">Датчик попадания</td><td>Пьезокерамический (фильтрация рикошетов)</td></tr>
+                            <tr><td class="text-white-50">Механизм</td><td>Сервопривод промышленного класса</td></tr>
+                            <tr><td class="text-white-50">Калибры</td><td>4.5мм — 9x19mm (с защитой механизма)</td></tr>
+                            <tr><td class="text-white-50">Подъем</td><td>1.5 сек до полной фиксации</td></tr>
+                        </tbody>
+                    </table>
+                </section>
+            </field>
+        </record>
+
+        <record id="product_shmalyai_hub" model="product.template">
+            <field name="name">Центральный Хаб (Raspberry Pi 5)</field>
+            <field name="categ_id" ref="shmalyai_cat_hubs"/>
+            <field name="type">consu</field>
+            <field name="is_storable" eval="True"/>
+            <field name="tracking">serial</field>
+            <field name="shmalyai_device_type">central_hub</field>
+            <field name="list_price">25000.0</field>
+            <field name="description_sale">Мозговой центр системы. Процессор 2.4GHz, 8GB RAM, встроенный брокер Mesh-сети.</field>
+            <field name="website_description" type="html">
+                <section class="bg-black text-white p-4 border border-danger border-opacity-20">
+                    <h3 class="tactical-header text-danger mb-4">СЕРВЕРНАЯ АРХИТЕКТУРА</h3>
+                    <div class="row g-3">
+                        <div class="col-6">
+                            <div class="p-3 bg-dark border border-secondary">
+                                <div class="small text-white-50">CPU</div>
+                                <div class="fw-bold">Broadcom BCM2712</div>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="p-3 bg-dark border border-secondary">
+                                <div class="small text-white-50">RAM</div>
+                                <div class="fw-bold">8GB LPDDR4X</div>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="mt-4 text-white-50 small text-uppercase tracking-widest">Обеспечивает работу нейросети YOLOv8 в реальном времени. Влагозащищенный корпус IP65.</p>
+                </section>
+            </field>
+        </record>
+
+        <record id="product_shmalyai_oko" model="product.template">
+            <field name="name">Шмаляй-Око (AI Camera)</field>
+            <field name="categ_id" ref="shmalyai_cat_targets"/>
+            <field name="type">consu</field>
+            <field name="is_storable" eval="True"/>
+            <field name="tracking">serial</field>
+            <field name="shmalyai_device_type">edge_node</field>
+            <field name="shmalyai_sensor_type">optical</field>
+            <field name="list_price">12500.0</field>
+            <field name="description_sale">Смарт-камера для анализа попаданий. 1080p, 60fps, ИИ-детекция калибра 4.5мм+.</field>
+            <field name="website_description" type="html">
+                <section class="bg-black text-white p-4 border border-danger border-opacity-20">
+                    <h3 class="tactical-header text-danger mb-4">ОПТИЧЕСКАЯ НЕЙРОСЕТЬ</h3>
+                    <ul class="list-unstyled mb-0">
+                        <li class="mb-2"><i class="fa fa-dot-circle-o text-danger me-2"></i> Разрешение: Full HD 1080p</li>
+                        <li class="mb-2"><i class="fa fa-dot-circle-o text-danger me-2"></i> Частота: 60 кадров в секунду</li>
+                        <li class="mb-2"><i class="fa fa-dot-circle-o text-danger me-2"></i> Угол обзора: 120 градусов</li>
+                        <li><i class="fa fa-dot-circle-o text-danger me-2"></i> Протокол: RTSP / WebRTC</li>
+                    </ul>
+                </section>
+            </field>
+        </record>
+
+        <!-- Software / Subscriptions -->
+        <record id="shmalyai_cat_software" model="product.category">
+            <field name="name">Shmalyai Software</field>
+        </record>
+
+        <record id="product_shmalyai_sub_lite" model="product.template">
+            <field name="name">Михалыч Lite (Подписка 1 мес)</field>
+            <field name="categ_id" ref="shmalyai_cat_software"/>
+            <field name="type">service</field>
+            <field name="shmalyai_device_type">software</field>
+            <field name="list_price">990.0</field>
+        </record>
+
+        <record id="product_shmalyai_sub_pro" model="product.template">
+            <field name="name">Михалыч Pro (Подписка 1 мес)</field>
+            <field name="categ_id" ref="shmalyai_cat_software"/>
+            <field name="type">service</field>
+            <field name="shmalyai_device_type">software</field>
+            <field name="list_price">2490.0</field>
+        </record>
+    </data>
+</odoo>

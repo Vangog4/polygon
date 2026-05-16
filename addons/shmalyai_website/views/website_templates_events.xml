@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Template for the Events Page -->
+    <template id="events_page" name="Shmalyai Events">
+        <t t-call="website.layout">
+            <div id="wrap" class="oe_structure shmalyai-v3-subpage bg-black text-white">
+                <!-- Premium Hero Section for Events -->
+                <section class="py-5 bg-black overflow-hidden position-relative border-bottom border-danger border-opacity-10" style="padding-top: 140px !important; padding-bottom: 100px !important;">
+                    <div class="position-absolute top-0 start-0 w-100 h-100" style="background: radial-gradient(circle at center, rgba(220, 53, 69, 0.1) 0%, transparent 70%);"></div>
+                    <div class="container position-relative z-index-1">
+                        <div class="text-center">
+                            <div class="tactical-label text-danger mb-3 mx-auto">FIELD_RANGE_OPERATIONS</div>
+                            <h1 class="display-2 fw-900 mb-3 tactical-header">РАБОТАЕМ В <span class="text-danger text-glow">ПЕРМСКОМ КРАЕ</span> И <span class="text-danger text-glow">УДМУРТИИ</span></h1>
+                            <p class="lead text-white-50 fs-4 mx-auto" style="max-width: 800px;">
+                                Мобильная ИИ-экосистема подготовки стрелков «ШМАЛЯЙ». <br/>
+                                Оперативное развертывание на вашей локации.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="tech-grid opacity-5"></div>
+                </section>
+
+                <!-- Tactical Service Packages -->
+                <section class="py-5 bg-900">
+                    <div class="container py-5">
+                        <div class="row g-4">
+                            <!-- Package: Corporate -->
+                            <div class="col-lg-4">
+                                <div class="tactical-card p-5 h-100 d-flex flex-column">
+                                    <div class="tactical-card-corner top-left"></div>
+                                    <div class="tactical-card-corner bottom-right"></div>
+                                    
+                                    <div class="d-flex justify-content-between align-items-start mb-4">
+                                        <div class="p-3 bg-danger bg-opacity-10 text-danger border border-danger border-opacity-20"><i class="fa fa-users fa-2x"></i></div>
+                                        <div class="font-monospace small text-white-25">PKG_ID: CORP-01</div>
+                                    </div>
+                                    
+                                    <h3 class="h2 fw-900 mb-3 tactical-header">КОРПОРАТИВ</h3>
+                                    <p class="text-white-50 mb-5">Превратите тимбилдинг в высокотехнологичное соревнование. Объективный ИИ-скоринг и азарт реальной стрельбы.</p>
+                                    
+                                    <div class="mt-auto">
+                                        <div class="display-4 fw-900 text-white mb-4">50 000 <span class="fs-4 text-danger">₽</span></div>
+                                        <ul class="list-unstyled mb-5 text-white-75 border-top border-secondary border-opacity-10 pt-4">
+                                            <li class="mb-3"><i class="fa fa-check text-danger me-2"></i>Комплект «Движ» (5 мишеней)</li>
+                                            <li class="mb-3"><i class="fa fa-check text-danger me-2"></i>1 Инструктор-оператор</li>
+                                            <li class="mb-3"><i class="fa fa-check text-danger me-2"></i>Логистика по региону</li>
+                                            <li class="mb-0"><i class="fa fa-check text-danger me-2"></i>Турнирная таблица Live</li>
+                                        </ul>
+                                        <a href="/contactus" class="btn btn-shmalyai-primary w-100">ЗАКАЗАТЬ РАСЧЕТ</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Package: Tactical -->
+                            <div class="col-lg-4">
+                                <div class="tactical-card p-5 h-100 d-flex flex-column active shadow-lg">
+                                    <div class="tactical-card-corner top-left"></div>
+                                    <div class="tactical-card-corner bottom-right"></div>
+                                    <div class="position-absolute top-0 end-0 m-3"><span class="badge bg-danger rounded-0 px-2 py-1">MOST_POPULAR</span></div>
+                                    
+                                    <div class="d-flex justify-content-between align-items-start mb-4">
+                                        <div class="p-3 bg-danger bg-opacity-10 text-danger border border-danger border-opacity-20"><i class="fa fa-crosshairs fa-2x"></i></div>
+                                        <div class="font-monospace small text-white-25">PKG_ID: TACT-04</div>
+                                    </div>
+                                    
+                                    <h3 class="h2 fw-900 mb-3 tactical-header">ТАКТИКА</h3>
+                                    <p class="text-white-50 mb-5">Профессиональная подготовка в любых условиях. Сложные сценарии, работа из-за укрытий и ночная детекция.</p>
+                                    
+                                    <div class="mt-auto">
+                                        <div class="display-4 fw-900 text-white mb-4">100 000 <span class="fs-4 text-danger">₽</span></div>
+                                        <ul class="list-unstyled mb-5 text-white-75 border-top border-secondary border-opacity-10 pt-4">
+                                            <li class="mb-3"><i class="fa fa-check text-danger me-2"></i>Комплект «Штурм» (15 мишеней)</li>
+                                            <li class="mb-3"><i class="fa fa-check text-danger me-2"></i>2 Инструктора-оператора</li>
+                                            <li class="mb-3"><i class="fa fa-check text-danger me-2"></i>Полевой лагерь / Питание</li>
+                                            <li class="mb-0"><i class="fa fa-check text-danger me-2"></i>Генераторы и автономность</li>
+                                        </ul>
+                                        <a href="/contactus" class="btn btn-shmalyai-primary w-100">ЗАКАЗАТЬ РАСЧЕТ</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Package: Sport -->
+                            <div class="col-lg-4">
+                                <div class="tactical-card p-5 h-100 d-flex flex-column">
+                                    <div class="tactical-card-corner top-left"></div>
+                                    <div class="tactical-card-corner bottom-right"></div>
+                                    
+                                    <div class="d-flex justify-content-between align-items-start mb-4">
+                                        <div class="p-3 bg-danger bg-opacity-10 text-danger border border-danger border-opacity-20"><i class="fa fa-trophy fa-2x"></i></div>
+                                        <div class="font-monospace small text-white-25">PKG_ID: SPORT-X</div>
+                                    </div>
+                                    
+                                    <h3 class="h2 fw-900 mb-3 tactical-header">СПОРТ (IPSC)</h3>
+                                    <p class="text-white-50 mb-5">Полная автоматизация матчей любого уровня. Мгновенная регистрация хитов и интеграция со скоринг-системами.</p>
+                                    
+                                    <div class="mt-auto">
+                                        <div class="display-4 fw-900 text-white mb-4">150 000 <span class="fs-4 text-danger">₽</span></div>
+                                        <ul class="list-unstyled mb-5 text-white-75 border-top border-secondary border-opacity-10 pt-4">
+                                            <li class="mb-3"><i class="fa fa-check text-danger me-2"></i>Комплект «Нейро» (30+ мишеней)</li>
+                                            <li class="mb-3"><i class="fa fa-check text-danger me-2"></i>Инженерная поддержка</li>
+                                            <li class="mb-3"><i class="fa fa-check text-danger me-2"></i>IP-скоринг в реальном времени</li>
+                                            <li class="mb-0"><i class="fa fa-check text-danger me-2"></i>Сертифицированное оборудование</li>
+                                        </ul>
+                                        <a href="/contactus" class="btn btn-shmalyai-primary w-100">ЗАКАЗАТЬ РАСЧЕТ</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                
+                <!-- Final CTA -->
+                <section class="py-5 bg-black text-center border-top border-secondary border-opacity-10">
+                    <div class="container py-5">
+                        <h2 class="display-4 fw-900 tactical-header mb-5">НУЖЕН <span class="text-danger">ИНДИВИДУАЛЬНЫЙ</span> РАСЧЕТ?</h2>
+                        <p class="text-white-50 fs-5 mb-5 mx-auto" style="max-width: 600px;">Мы можем разработать уникальный сценарий развертывания под ваши задачи и бюджет в Пермском крае и Удмуртии.</p>
+                        <a href="/contactus" class="btn btn-shmalyai-primary btn-lg px-5">СВЯЗАТЬСЯ С ОПЕРАТОРОМ</a>
+                    </div>
+                </section>
+            </div>
+        </t>
+    </template>
+
+    <!-- Create Page Entry Permanently -->
+    <record id="shmalyai_website_page_events" model="website.page">
+        <field name="name">Выездные полигоны</field>
+        <field name="url">/events</field>
+        <field name="type">qweb</field>
+        <field name="key">shmalyai_website.events_page</field>
+        <field name="view_id" ref="events_page"/>
+        <field name="is_published">True</field>
+        <field name="active">True</field>
+        <field name="website_id" ref="website.default_website"/>
+    </record>
+</odoo>

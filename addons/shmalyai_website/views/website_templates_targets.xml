@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Section: Targets with Styled Placeholders -->
+    <template id="s_shmalyai_targets" name="Shmalyai Targets">
+        <section class="s_shmalyai_targets bg-black pt104 pb104">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <div class="tactical-label text-danger mb-3 mx-auto">КАТАЛОГ_УСТРОЙСТВ</div>
+                    <h2 class="display-4 fw-900 text-white mb-3 text-uppercase tactical-header">ЛИНИЙКА <span class="text-danger text-glow">ОБОРУДОВАНИЯ</span></h2>
+                    <p class="text-white-50 fs-5">Профессиональные инструменты для любых задач: от частных тренировок до спецподразделений</p>
+                </div>
+                <div class="row g-4">
+                    <!-- Target: Svetlyak -->
+                    <div class="col-md-4">
+                        <div class="tactical-card bg-900 p-0 text-center overflow-hidden h-100">
+                             <div class="tactical-card-corner top-left"></div>
+                             <div class="tactical-card-corner bottom-right"></div>
+                             <div class="target-visual bg-black d-flex align-items-center justify-content-center overflow-hidden" style="height: 300px;">
+                                 <!-- SVG Svetlyak -->
+                                 <svg width="200" height="200" viewBox="0 0 100 100">
+                                     <defs>
+                                         <radialGradient id="grad_red" cx="50%" cy="50%" r="50%">
+                                             <stop offset="0%" style="stop-color:#ff0000;stop-opacity:1" />
+                                             <stop offset="100%" style="stop-color:#000000;stop-opacity:0" />
+                                         </radialGradient>
+                                     </defs>
+                                     <circle cx="50" cy="50" r="45" fill="none" stroke="#222" stroke-width="1"/>
+                                     <circle cx="50" cy="50" r="30" fill="url(#grad_red)" class="animate-pulse"/>
+                                     <rect x="48" y="10" width="4" height="80" fill="#dc3545" opacity="0.3"/>
+                                     <rect x="10" y="48" width="80" height="4" fill="#dc3545" opacity="0.3"/>
+                                 </svg>
+                             </div>
+                             <div class="p-4 bg-black">
+                                 <div class="d-flex justify-content-between align-items-center mb-3">
+                                     <span class="badge bg-danger rounded-0 px-2 py-1 small">СКОРОСТЬ</span>
+                                     <span class="text-white-50 small font-monospace">ID: SHM-L1</span>
+                                 </div>
+                                 <h4 class="text-white mb-3 fw-900 text-uppercase tactical-header">СВЕТЛЯК</h4>
+                                 <p class="text-white-50 small mb-4">Светодиодный модуль реакции. 16млн цветов, высокая яркость. Виден на прямом солнце.</p>
+                                 <ul class="list-unstyled text-start small text-white-75 border-top border-secondary border-opacity-20 pt-3 mb-0">
+                                     <li><i class="fa fa-check text-danger me-2"></i> Задержка: &lt; 10мс</li>
+                                     <li><i class="fa fa-check text-danger me-2"></i> Mesh-связь</li>
+                                     <li><i class="fa fa-check text-danger me-2"></i> АКБ: 12 часов</li>
+                                 </ul>
+                             </div>
+                        </div>
+                    </div>
+                    <!-- Target: Vstanka -->
+                    <div class="col-md-4">
+                        <div class="tactical-card bg-900 p-0 text-center overflow-hidden h-100">
+                             <div class="tactical-card-corner top-left"></div>
+                             <div class="tactical-card-corner bottom-right"></div>
+                             <div class="target-visual bg-black d-flex align-items-center justify-content-center overflow-hidden" style="height: 300px;">
+                                 <!-- SVG Vstanka -->
+                                 <svg width="200" height="200" viewBox="0 0 100 100">
+                                     <path d="M40 90 L60 90 L55 20 L45 20 Z" fill="#333" stroke="#dc3545" stroke-width="2"/>
+                                     <circle cx="50" cy="35" r="8" fill="#111" stroke="#dc3545" stroke-width="1"/>
+                                     <path d="M30 90 L70 90" stroke="#444" stroke-width="4"/>
+                                     <rect x="45" y="85" width="10" height="10" fill="#dc3545">
+                                         <animate attributeName="opacity" values="0.3;1;0.3" dur="2s" repeatCount="indefinite" />
+                                     </rect>
+                                 </svg>
+                             </div>
+                             <div class="p-4 bg-black">
+                                 <div class="d-flex justify-content-between align-items-center mb-3">
+                                     <span class="badge bg-danger rounded-0 px-2 py-1 small">РЕСУРС</span>
+                                     <span class="text-white-50 small font-monospace">ID: SHM-P4</span>
+                                 </div>
+                                 <h4 class="text-white mb-3 fw-900 text-uppercase tactical-header">ВСТАНЬКА</h4>
+                                 <p class="text-white-50 small mb-4">Авто-поппер из бронестали Hardox 500. Выдерживает калибр до .308 Win.</p>
+                                 <ul class="list-unstyled text-start small text-white-75 border-top border-secondary border-opacity-20 pt-3 mb-0">
+                                     <li><i class="fa fa-check text-danger me-2"></i> Сталь: Hardox 500</li>
+                                     <li><i class="fa fa-check text-danger me-2"></i> Подъем: 1.5 сек</li>
+                                     <li><i class="fa fa-check text-danger me-2"></i> Пьезо-датчик</li>
+                                 </ul>
+                             </div>
+                        </div>
+                    </div>
+                    <!-- Target: Oko -->
+                    <div class="col-md-4">
+                        <div class="tactical-card bg-900 p-0 text-center overflow-hidden h-100">
+                             <div class="tactical-card-corner top-left"></div>
+                             <div class="tactical-card-corner bottom-right"></div>
+                             <div class="target-visual bg-black d-flex align-items-center justify-content-center overflow-hidden" style="height: 300px;">
+                                 <!-- SVG Oko -->
+                                 <svg width="200" height="200" viewBox="0 0 100 100">
+                                     <rect x="25" y="25" width="50" height="50" rx="10" fill="#111" stroke="#dc3545" stroke-width="2"/>
+                                     <circle cx="50" cy="50" r="15" fill="#000" stroke="#dc3545" stroke-width="1"/>
+                                     <circle cx="50" cy="50" r="5" fill="#f00">
+                                         <animate attributeName="r" values="3;6;3" dur="3s" repeatCount="indefinite" />
+                                     </circle>
+                                     <path d="M30 35 L40 35 M30 45 L30 35" stroke="#dc3545" stroke-width="1"/>
+                                     <path d="M70 65 L60 65 M70 55 L70 65" stroke="#dc3545" stroke-width="1"/>
+                                 </svg>
+                             </div>
+                             <div class="p-4 bg-black">
+                                 <div class="d-flex justify-content-between align-items-center mb-3">
+                                     <span class="badge bg-danger rounded-0 px-2 py-1 small">ИИ_ЯДРО</span>
+                                     <span class="text-white-50 small font-monospace">ID: SHM-EYE</span>
+                                 </div>
+                                 <h4 class="text-white mb-3 fw-900 text-uppercase tactical-header">ОКО</h4>
+                                 <p class="text-white-50 small mb-4">Интеллектуальная камера скоринга. YOLOv8 детекция на борту. 1080p 60fps.</p>
+                                 <ul class="list-unstyled text-start small text-white-75 border-top border-secondary border-opacity-20 pt-3 mb-0">
+                                     <li><i class="fa fa-check text-danger me-2"></i> ИИ: YOLOv8 Nano</li>
+                                     <li><i class="fa fa-check text-danger me-2"></i> Ночное зрение</li>
+                                     <li><i class="fa fa-check text-danger me-2"></i> Обзор: 120°</li>
+                                 </ul>
+                             </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+</odoo>

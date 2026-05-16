@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <!-- Kit Products -->
+        <record id="product_kit_start" model="product.template">
+            <field name="name">Комплект «Шмаляй-Старт»</field>
+            <field name="type">consu</field>
+            <field name="shmalyai_device_type">accessory</field>
+            <field name="shmalyai_is_kit" eval="True"/>
+            <field name="list_price">44900.0</field>
+            <field name="description_sale">Базовый набор для частных тренировок. 3 Светляка, 1 Встанька, 1 Хаб.</field>
+            <field name="website_description" type="html">
+                <section class="bg-black text-white p-5 border-start border-danger border-4">
+                    <h2 class="tactical-header mb-4">БАЗОВОЕ РАЗВЕРТЫВАНИЕ</h2>
+                    <p class="lead text-white-75 mb-5">Идеальный выбор для индивидуальной стрелковой подготовки и малых групп. Включает все необходимое для запуска системы за 5 минут.</p>
+                    <div class="row g-4">
+                        <div class="col-md-4">
+                            <div class="p-3 bg-dark border border-secondary text-center">
+                                <div class="display-6 fw-bold text-danger">3</div>
+                                <div class="small text-uppercase">Светляка</div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="p-3 bg-dark border border-secondary text-center">
+                                <div class="display-6 fw-bold text-danger">1</div>
+                                <div class="small text-uppercase">Встанька</div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="p-3 bg-dark border border-secondary text-center">
+                                <div class="display-6 fw-bold text-danger">1</div>
+                                <div class="small text-uppercase">Хаб</div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </field>
+        </record>
+
+        <!-- BoM for Start Kit -->
+        <record id="bom_kit_start" model="mrp.bom">
+            <field name="product_tmpl_id" ref="product_kit_start"/>
+            <field name="product_qty">1</field>
+            <field name="type">phantom</field>
+        </record>
+
+        <record id="bom_line_start_svetlyak" model="mrp.bom.line">
+            <field name="bom_id" ref="bom_kit_start"/>
+            <field name="product_id" ref="shmalyai_core.product_shmalyai_svetlyak"/>
+            <field name="product_qty">3</field>
+        </record>
+
+        <record id="bom_line_start_vstanka" model="mrp.bom.line">
+            <field name="bom_id" ref="bom_kit_start"/>
+            <field name="product_id" ref="shmalyai_core.product_shmalyai_vstanka"/>
+            <field name="product_qty">1</field>
+        </record>
+
+        <record id="bom_line_start_hub" model="mrp.bom.line">
+            <field name="bom_id" ref="bom_kit_start"/>
+            <field name="product_id" ref="shmalyai_core.product_shmalyai_hub"/>
+            <field name="product_qty">1</field>
+        </record>
+
+        <!-- Kit: Движ -->
+        <record id="product_kit_dvizh" model="product.template">
+            <field name="name">Комплект «Шмаляй-Движ»</field>
+            <field name="type">consu</field>
+            <field name="shmalyai_is_kit" eval="True"/>
+            <field name="list_price">59900.0</field>
+            <field name="description_sale">Расширенный комплект для динамической стрельбы. 5 Светляков, 2 Встаньки, 1 Хаб.</field>
+            <field name="website_description" type="html">
+                <section class="bg-black text-white p-5 border-start border-danger border-4">
+                    <h2 class="tactical-header mb-4">ДИНАМИЧЕСКИЙ ОГНЕВОЙ РУБЕЖ</h2>
+                    <p class="lead text-white-75 mb-5">Комплект "Движ" позволяет создавать сложные сценарии с множественными целями и переносами огня на 180 градусов.</p>
+                    <div class="row g-4 mb-5">
+                        <div class="col-md-4"><div class="p-3 bg-dark border border-secondary text-center"><div class="display-6 fw-bold text-danger">5</div><div class="small text-uppercase">Светляков</div></div></div>
+                        <div class="col-md-4"><div class="p-3 bg-dark border border-secondary text-center"><div class="display-6 fw-bold text-danger">2</div><div class="small text-uppercase">Встаньки</div></div></div>
+                        <div class="col-md-4"><div class="p-3 bg-dark border border-secondary text-center"><div class="display-6 fw-bold text-danger">1</div><div class="small text-uppercase">Хаб</div></div></div>
+                    </div>
+                    <div class="alert alert-danger bg-danger bg-opacity-10 border-danger text-white rounded-0">
+                        <i class="fa fa-warning me-2"></i> РЕКОМЕНДУЕТСЯ ДЛЯ ПОДГОТОВКИ К ПРАКТИЧЕСКОЙ СТРЕЛЬБЕ
+                    </div>
+                </section>
+            </field>
+        </record>
+
+        <record id="bom_kit_dvizh" model="mrp.bom">
+            <field name="product_tmpl_id" ref="product_kit_dvizh"/>
+            <field name="product_qty">1</field>
+            <field name="type">phantom</field>
+        </record>
+
+        <record id="bom_line_dvizh_svetlyak" model="mrp.bom.line">
+            <field name="bom_id" ref="bom_kit_dvizh"/>
+            <field name="product_id" ref="shmalyai_core.product_shmalyai_svetlyak"/>
+            <field name="product_qty">5</field>
+        </record>
+
+        <record id="bom_line_dvizh_vstanka" model="mrp.bom.line">
+            <field name="bom_id" ref="bom_kit_dvizh"/>
+            <field name="product_id" ref="shmalyai_core.product_shmalyai_vstanka"/>
+            <field name="product_qty">2</field>
+        </record>
+
+        <record id="bom_line_dvizh_hub" model="mrp.bom.line">
+            <field name="bom_id" ref="bom_kit_dvizh"/>
+            <field name="product_id" ref="shmalyai_core.product_shmalyai_hub"/>
+            <field name="product_qty">1</field>
+        </record>
+
+        <!-- Kit: Штурм -->
+        <record id="product_kit_shturm" model="product.template">
+            <field name="name">Комплект «Шмаляй-Штурм»</field>
+            <field name="type">consu</field>
+            <field name="shmalyai_is_kit" eval="True"/>
+            <field name="list_price">129900.0</field>
+            <field name="description_sale">Профессиональный комплекс. 10 Светляков, 5 Встанек, 2 Око, 1 Хаб.</field>
+            <field name="website_description" type="html">
+                <section class="bg-black text-white p-5 border-start border-danger border-4">
+                    <h2 class="tactical-header mb-4">КОМПЛЕКС "ШТУРМ"</h2>
+                    <p class="lead text-white-75 mb-5">Полноценная система для тактических групп. Интеллектуальный скоринг и видео-аналитика в комплекте.</p>
+                    <div class="row g-4">
+                        <div class="col-md-3"><div class="p-3 bg-dark border border-secondary text-center"><div class="display-6 fw-bold text-danger">10</div><div class="small text-uppercase">Светляков</div></div></div>
+                        <div class="col-md-3"><div class="p-3 bg-dark border border-secondary text-center"><div class="display-6 fw-bold text-danger">5</div><div class="small text-uppercase">Встанек</div></div></div>
+                        <div class="col-md-3"><div class="p-3 bg-dark border border-secondary text-center"><div class="display-6 fw-bold text-danger">2</div><div class="small text-uppercase">Око (AI)</div></div></div>
+                        <div class="col-md-3"><div class="p-3 bg-dark border border-secondary text-center"><div class="display-6 fw-bold text-danger">1</div><div class="small text-uppercase">Хаб</div></div></div>
+                    </div>
+                </section>
+            </field>
+        </record>
+
+        <record id="bom_kit_shturm" model="mrp.bom">
+            <field name="product_tmpl_id" ref="product_kit_shturm"/>
+            <field name="product_qty">1</field>
+            <field name="type">phantom</field>
+        </record>
+
+        <record id="bom_line_shturm_svetlyak" model="mrp.bom.line">
+            <field name="bom_id" ref="bom_kit_shturm"/>
+            <field name="product_id" ref="shmalyai_core.product_shmalyai_svetlyak"/>
+            <field name="product_qty">10</field>
+        </record>
+
+        <record id="bom_line_shturm_vstanka" model="mrp.bom.line">
+            <field name="bom_id" ref="bom_kit_shturm"/>
+            <field name="product_id" ref="shmalyai_core.product_shmalyai_vstanka"/>
+            <field name="product_qty">5</field>
+        </record>
+
+        <record id="bom_line_shturm_oko" model="mrp.bom.line">
+            <field name="bom_id" ref="bom_kit_shturm"/>
+            <field name="product_id" ref="shmalyai_core.product_shmalyai_oko"/>
+            <field name="product_qty">2</field>
+        </record>
+
+        <record id="bom_line_shturm_hub" model="mrp.bom.line">
+            <field name="bom_id" ref="bom_kit_shturm"/>
+            <field name="product_id" ref="shmalyai_core.product_shmalyai_hub"/>
+            <field name="product_qty">1</field>
+        </record>
+
+        <!-- Kit: Нейро -->
+        <record id="product_kit_neyro" model="product.template">
+            <field name="name">Комплект «Шмаляй-Нейро» (Ultimate AI)</field>
+            <field name="type">consu</field>
+            <field name="shmalyai_is_kit" eval="True"/>
+            <field name="list_price">249900.0</field>
+            <field name="description_sale">Максимальная конфигурация. 20 Светляков, 10 Встанек, 5 Око, 2 Хаба.</field>
+            <field name="website_description" type="html">
+                <section class="bg-black text-white p-5 border-start border-danger border-4 position-relative overflow-hidden">
+                    <div class="position-absolute top-0 end-0 p-3 bg-danger text-white fw-bold rotate-45">ULTRALINE</div>
+                    <h2 class="tactical-header mb-4">НЕЙРОСЕТЕВОЙ ПОЛИГОН</h2>
+                    <p class="lead text-white-75 mb-5">Полная автоматизация тренировочного процесса для целых подразделений. Масштабируемая Mesh-сеть с резервированием каналов.</p>
+                    <div class="row g-4">
+                        <div class="col-md-3"><div class="p-3 bg-dark border border-danger text-center"><div class="display-5 fw-bold text-danger">20</div><div class="small text-uppercase">Светляков</div></div></div>
+                        <div class="col-md-3"><div class="p-3 bg-dark border border-danger text-center"><div class="display-5 fw-bold text-danger">10</div><div class="small text-uppercase">Встанек</div></div></div>
+                        <div class="col-md-3"><div class="p-3 bg-dark border border-danger text-center"><div class="display-5 fw-bold text-danger">5</div><div class="small text-uppercase">Око (AI)</div></div></div>
+                        <div class="col-md-3"><div class="p-3 bg-dark border border-danger text-center"><div class="display-5 fw-bold text-danger">2</div><div class="small text-uppercase">Хаба</div></div></div>
+                    </div>
+                </section>
+            </field>
+        </record>
+
+        <record id="bom_kit_neyro" model="mrp.bom">
+            <field name="product_tmpl_id" ref="product_kit_neyro"/>
+            <field name="product_qty">1</field>
+            <field name="type">phantom</field>
+        </record>
+
+        <record id="bom_line_neyro_svetlyak" model="mrp.bom.line">
+            <field name="bom_id" ref="bom_kit_neyro"/>
+            <field name="product_id" ref="shmalyai_core.product_shmalyai_svetlyak"/>
+            <field name="product_qty">20</field>
+        </record>
+
+        <record id="bom_line_neyro_vstanka" model="mrp.bom.line">
+            <field name="bom_id" ref="bom_kit_neyro"/>
+            <field name="product_id" ref="shmalyai_core.product_shmalyai_vstanka"/>
+            <field name="product_qty">10</field>
+        </record>
+
+        <record id="bom_line_neyro_oko" model="mrp.bom.line">
+            <field name="bom_id" ref="bom_kit_neyro"/>
+            <field name="product_id" ref="shmalyai_core.product_shmalyai_oko"/>
+            <field name="product_qty">5</field>
+        </record>
+
+        <record id="bom_line_neyro_hub" model="mrp.bom.line">
+            <field name="bom_id" ref="bom_kit_neyro"/>
+            <field name="product_id" ref="shmalyai_core.product_shmalyai_hub"/>
+            <field name="product_qty">2</field>
+        </record>
+
+
+    </data>
+</odoo>

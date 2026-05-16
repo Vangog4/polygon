@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <!-- Event Categories -->
+        <record id="cat_shmalyai_events" model="product.category">
+            <field name="name">Shmalyai Events</field>
+        </record>
+
+        <!-- Event Products (Services) -->
+        <record id="product_event_corporate" model="product.template">
+            <field name="name">Выездной полигон: Корпоратив (Teambuilding)</field>
+            <field name="categ_id" ref="cat_shmalyai_events"/>
+            <field name="type">service</field>
+            <field name="list_price">50000.0</field>
+            <field name="description_sale">Организация стрелкового корпоратива. Включено: комплект «Движ», 1 инструктор, логистика в пределах 50км.</field>
+        </record>
+
+        <record id="product_event_tactical" model="product.template">
+            <field name="name">Выездной полигон: Тактика (Mil-Sim)</field>
+            <field name="categ_id" ref="cat_shmalyai_events"/>
+            <field name="type">service</field>
+            <field name="list_price">100000.0</field>
+            <field name="description_sale">Профессиональный тактический тренинг. Включено: комплект «Штурм», 2 инструктора, полевой лагерь, генераторы.</field>
+        </record>
+
+        <record id="product_event_sport" model="product.template">
+            <field name="name">Выездной полигон: Спорт (IPSC/IDPA)</field>
+            <field name="categ_id" ref="cat_shmalyai_events"/>
+            <field name="type">service</field>
+            <field name="list_price">150000.0</field>
+            <field name="description_sale">Обеспечение спортивных матчей. Включено: комплект «Нейро», техподдержка, автоматизация скоринга.</field>
+        </record>
+    </data>
+</odoo>
